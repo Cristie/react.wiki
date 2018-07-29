@@ -1,5 +1,6 @@
 Welcome to the react wiki!
 
+Security Vulnerability Public Notice
 
 There is a security vulnerability in one or more of React.NET dependencies. Learn more, 
 https://github.com/Cristie/React.NET/wiki[React.NET Wiki Home]
