@@ -1,4 +1,6 @@
-Welcome to the react wiki!
+Welcome to the https://github.com/Cristie/react[react] Wiki.
+
+https://www.facebook.com/mpcbycristie[Cristie on Facebook]
 
 Security Vulnerability Public Notice
 
