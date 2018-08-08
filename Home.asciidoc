@@ -1,7 +1,5 @@
 Welcome to the https://github.com/Cristie/react[react] Wiki.
 
-https://www.facebook.com/mpcbycristie[Cristie on Facebook]
-
 Security Vulnerability Public Notice
 
 There is a security vulnerability in one or more of https://github.com/reactjs/React.NET[React.NET] dependencies. Learn more, https://github.com/Cristie/React.NET/wiki[React.NET Wiki Home]. Subsequently, any and all development of this https://github.com/facebook/react[prototype] of https://github.com/Cristie/React.NET[React.NET] are affected.
